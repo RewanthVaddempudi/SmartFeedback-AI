@@ -2,7 +2,10 @@
 
 A sentiment and emotion analysis web app powered by **Hugging Face Transformers**, **PyTorch**, **Pandas**, and **Plotly** — available in both **Gradio** (`app.py`) and **Streamlit** (`streamlit_app/app.py`).
 
+[![Live App](https://img.shields.io/badge/Live%20App-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://smartfeedback-ai-gwqc2tk2nl98m5il2qbn7x.streamlit.app/)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RewanthVaddempudi/SmartFeedback-AI/blob/main/SmartFeedback_AI.ipynb)
+
+**Live Demo:** https://smartfeedback-ai-gwqc2tk2nl98m5il2qbn7x.streamlit.app/
 
 ## Features
 
