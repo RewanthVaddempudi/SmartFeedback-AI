@@ -1,3 +1,14 @@
+---
+title: SmartFeedback AI
+emoji: 💬
+colorFrom: blue
+colorTo: green
+sdk: gradio
+sdk_version: 6.34.0
+app_file: app.py
+pinned: false
+---
+
 # SmartFeedback AI
 
 A sentiment and emotion analysis web app built with **Gradio**, **Hugging Face Transformers**, **PyTorch**, **Pandas**, and **Plotly**.
